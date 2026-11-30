@@ -1,17 +1,17 @@
 class Scrutiny < Formula
   desc "Code review and ticket implementation CLI for AI agent skills"
   homepage "https://github.com/morphet81/scrutiny"
-  version "0.9.2"
+  version "0.9.3"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/morphet81/scrutiny/releases/download/v0.9.2/scrutiny-aarch64-apple-darwin"
-    sha256 "b9f8f61ca1ae62982b7d6b56c7736e9a526580a7d7b74bc9758979581ca5861a"
+    url "https://github.com/morphet81/scrutiny/releases/download/v0.9.3/scrutiny-aarch64-apple-darwin"
+    sha256 "862abb6372a6564a122d22bade1bdd87a2eefa54dbddf47b3cb4ce307baeb19b"
   elsif OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/morphet81/scrutiny/releases/download/v0.9.2/scrutiny-x86_64-unknown-linux-gnu"
-    sha256 "c3128319d5051df70e9232818eae0b58b01199600c2a873e21f9fb4b92d8365b"
+    url "https://github.com/morphet81/scrutiny/releases/download/v0.9.3/scrutiny-x86_64-unknown-linux-gnu"
+    sha256 "b6239473df19eb424bf6d0a090fb832ba3550ada9da11e0edd6bba08a830ae1d"
   elsif OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/morphet81/scrutiny/releases/download/v0.9.2/scrutiny-aarch64-unknown-linux-gnu"
-    sha256 "64a6ac415120046617a84dfda9d91825127370aaabdea909b5754253e1861b8e"
+    url "https://github.com/morphet81/scrutiny/releases/download/v0.9.3/scrutiny-aarch64-unknown-linux-gnu"
+    sha256 "a1892f087528fae79e6aa4d39b1045b0dca8d2b82a598f47cd10282c3b398aeb"
   else
     odie "scrutiny: unsupported platform (macOS Apple Silicon or Linux amd64/arm64 only)"
   end
